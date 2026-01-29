@@ -1,0 +1,8 @@
+{
+  "name": "ASF Audit Pro",
+  "description": "Ứng dụng đánh giá an toàn sinh học thực địa cho trang trại chăn nuôi heo, chuyên biệt cho phòng chống dịch Tả heo Châu Phi (ASF).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
